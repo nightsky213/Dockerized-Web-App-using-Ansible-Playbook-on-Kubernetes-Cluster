@@ -1,0 +1,5 @@
+- hosts: master
+  become: yes
+  tasks:
+    - name: Apply Kubernetes deployment
+      command: kubectl apply -f ./k8s/

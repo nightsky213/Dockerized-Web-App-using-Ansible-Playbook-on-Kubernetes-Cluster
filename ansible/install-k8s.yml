@@ -1,0 +1,7 @@
+- hosts: all
+  become: yes
+  tasks:
+    - name: Install kubeadm, kubelet, kubectl
+      apt:
+        name: ['kubeadm', 'kubelet', 'kubectl']
+        state: present

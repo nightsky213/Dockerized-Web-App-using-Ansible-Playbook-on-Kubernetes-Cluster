@@ -1,0 +1,5 @@
+- hosts: master
+  become: yes
+  tasks:
+    - name: Build Docker image
+      command: docker build -t webapp:latest ./app
